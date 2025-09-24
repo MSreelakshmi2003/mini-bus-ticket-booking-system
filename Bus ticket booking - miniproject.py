@@ -106,7 +106,7 @@ while True:
 
         if payment=="YES":
             print("Payment confirmed!")
-            booking_time = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            booking_time = datetime.datetime.now()
             print("\n BOOKING INFORMATION ")
             print(f"Booking Time: {booking_time}")
             print(f"Total Fare: ₹{total_fare}")
